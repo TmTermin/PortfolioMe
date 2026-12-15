@@ -627,9 +627,9 @@ export default function Footer() {
 
           gap: 11px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .16em;
 
@@ -650,7 +650,7 @@ export default function Footer() {
 
           color: #fff;
 
-          font-size: 7px;
+          font-size: 13px;
 
           transition:
             transform .45s
@@ -690,9 +690,9 @@ export default function Footer() {
 
           gap: 8px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           letter-spacing: .15em;
 
@@ -741,9 +741,9 @@ export default function Footer() {
 
           gap: 9px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           letter-spacing: .12em;
 
@@ -776,9 +776,9 @@ export default function Footer() {
 
           gap: 12px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           letter-spacing: .2em;
 
@@ -956,7 +956,7 @@ export default function Footer() {
         }
 
         .pf-floating-mark span {
-          font-size: 22px;
+          font-size: 26px;
 
           transition:
             transform .4s
@@ -1006,7 +1006,7 @@ export default function Footer() {
 
           margin: 0;
 
-          font-size: 9px;
+          font-size: 15px;
 
           line-height: 1.8;
 
@@ -1020,9 +1020,9 @@ export default function Footer() {
 
           gap: 10px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           letter-spacing: .14em;
 
@@ -1078,9 +1078,9 @@ export default function Footer() {
 
           gap: 12px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           letter-spacing: .15em;
 
@@ -1129,7 +1129,7 @@ export default function Footer() {
 
           text-decoration: none;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
           transition:
             transform .45s
@@ -1155,7 +1155,7 @@ export default function Footer() {
         }
 
         .pf-button-number {
-          font-size: 6px;
+          font-size: 12px;
 
           color:
             var(--pf-accent);
@@ -1164,7 +1164,7 @@ export default function Footer() {
         .pf-button-label {
           margin-left: 20px;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .17em;
 
@@ -1179,7 +1179,7 @@ export default function Footer() {
             Arial,
             sans-serif;
 
-          font-size: 20px;
+          font-size: 24px;
 
           color:
             var(--pf-accent);
@@ -1266,9 +1266,9 @@ export default function Footer() {
         }
 
         .pf-info-item small {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 5px;
+          font-size: 12.5px;
 
           letter-spacing: .16em;
 
@@ -1277,9 +1277,9 @@ export default function Footer() {
         }
 
         .pf-info-item strong {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .08em;
 
@@ -1410,9 +1410,9 @@ export default function Footer() {
         }
 
         .pf-signature-core span {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 9px;
+          font-size: 15px;
 
           color:
             var(--pf-accent);
@@ -1463,9 +1463,9 @@ export default function Footer() {
 
           gap: 9px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           letter-spacing: .13em;
 
@@ -1500,7 +1500,7 @@ export default function Footer() {
           color:
             var(--pf-accent);
 
-          font-size: 14px;
+          font-size: 19px;
 
           animation:
             pf-bottom-arrow
@@ -1568,7 +1568,7 @@ export default function Footer() {
         }
 
         .pf-marquee-group span {
-          font-size: 8px;
+          font-size: 14px;
 
           font-weight: 700;
 
@@ -1579,7 +1579,7 @@ export default function Footer() {
         }
 
         .pf-marquee-group b {
-          font-size: 7px;
+          font-size: 13px;
 
           color:
             var(--pf-accent);
@@ -1775,7 +1775,7 @@ export default function Footer() {
           }
 
           .pf-floating-mark span {
-            font-size: 15px;
+            font-size: 20px;
           }
 
           .pf-description {
@@ -1893,16 +1893,16 @@ export default function Footer() {
           }
 
           .pf-description p {
-            font-size: 8px;
+            font-size: 14px;
           }
 
           .pf-info-item strong {
-            font-size: 6px;
+            font-size: 12px;
           }
 
           .pf-bottom-left,
           .pf-bottom-right {
-            font-size: 5px;
+            font-size: 12.5px;
           }
 
           .pf-bottom-right span {

@@ -917,9 +917,9 @@ export default function Contact() {
         }
 
         .ct7-section-number span {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 11px;
+          font-size: 17px;
 
           color:
             var(--ct7-accent);
@@ -935,9 +935,9 @@ export default function Contact() {
 
         .ct7-section-number small,
         .ct7-status small {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .18em;
 
@@ -1017,9 +1017,9 @@ export default function Contact() {
 
           margin-bottom: 28px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .2em;
 
@@ -1117,7 +1117,7 @@ export default function Contact() {
           margin:
             40px 0 30px;
 
-          font-size: 11px;
+          font-size: 17px;
 
           line-height: 1.8;
 
@@ -1176,9 +1176,9 @@ export default function Contact() {
         }
 
         .ct7-cta-index {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           color:
             var(--ct7-accent);
@@ -1187,9 +1187,9 @@ export default function Contact() {
         .ct7-cta-text {
           margin-left: 25px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .18em;
         }
@@ -1197,7 +1197,7 @@ export default function Contact() {
         .ct7-cta-arrow {
           margin-left: auto;
 
-          font-size: 22px;
+          font-size: 26px;
 
           color:
             var(--ct7-accent);
@@ -1368,9 +1368,9 @@ export default function Contact() {
         }
 
         .ct7-orbit-core span {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 13px;
+          font-size: 19px;
 
           letter-spacing: .1em;
 
@@ -1428,9 +1428,9 @@ export default function Contact() {
           right: 0;
           top: 25px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           letter-spacing: .12em;
 
@@ -1543,9 +1543,9 @@ export default function Contact() {
         }
 
         .ct7-card-number {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           color:
             var(--ct7-accent);
@@ -1562,9 +1562,9 @@ export default function Contact() {
             1px solid
             rgba(255,255,255,.1);
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 9px;
+          font-size: 15px;
 
           color:
             rgba(255,255,255,.5);
@@ -1590,7 +1590,7 @@ export default function Contact() {
         .ct7-card-arrow {
           margin-left: auto;
 
-          font-size: 16px;
+          font-size: 21px;
 
           color:
             rgba(255,255,255,.35);
@@ -1629,16 +1629,16 @@ export default function Contact() {
         }
 
         .ct7-card-middle small {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           color:
             rgba(255,255,255,.27);
         }
 
         .ct7-card-middle strong {
-          font-size: 13px;
+          font-size: 19px;
 
           letter-spacing: -.01em;
         }
@@ -1655,9 +1655,9 @@ export default function Contact() {
 
           white-space: nowrap;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           color:
             rgba(255,255,255,.38);
@@ -1698,9 +1698,9 @@ export default function Contact() {
 
         .ct7-card-bottom small,
         .ct7-card-bottom b {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 5px;
+          font-size: 12.5px;
 
           letter-spacing: .12em;
         }
@@ -1862,9 +1862,9 @@ export default function Contact() {
 
           cursor: pointer;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           letter-spacing: .14em;
 
@@ -1885,7 +1885,7 @@ export default function Contact() {
         }
 
         .ct7-copy b {
-          font-size: 8px;
+          font-size: 14px;
 
           color:
             var(--ct7-accent);
@@ -1926,9 +1926,9 @@ export default function Contact() {
 
           gap: 10px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           letter-spacing: .14em;
 
@@ -1957,9 +1957,9 @@ export default function Contact() {
 
           gap: 9px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           color:
             rgba(255,255,255,.2);
@@ -1997,7 +1997,7 @@ export default function Contact() {
           color:
             var(--ct7-accent);
 
-          font-size: 13px;
+          font-size: 19px;
 
           animation:
             ct7-arrow-down
@@ -2065,7 +2065,7 @@ export default function Contact() {
         }
 
         .ct7-marquee-group span {
-          font-size: 9px;
+          font-size: 15px;
 
           font-weight: 700;
 
@@ -2079,7 +2079,7 @@ export default function Contact() {
           color:
             var(--ct7-accent);
 
-          font-size: 7px;
+          font-size: 13px;
         }
 
         @keyframes ct7-marquee {
@@ -2232,7 +2232,7 @@ export default function Contact() {
           }
 
           .ct7-status small {
-            font-size: 6px;
+            font-size: 12px;
           }
 
           .ct7-section-number i {
@@ -2263,7 +2263,7 @@ export default function Contact() {
           .ct7-intro {
             margin-top: 30px;
 
-            font-size: 10px;
+            font-size: 16px;
           }
 
           .ct7-right {
@@ -2344,7 +2344,7 @@ export default function Contact() {
           .ct7-cta-text {
             margin-left: 15px;
 
-            font-size: 6px;
+            font-size: 12px;
           }
 
           .ct7-card {
@@ -2358,11 +2358,11 @@ export default function Contact() {
           }
 
           .ct7-card-middle strong {
-            font-size: 12px;
+            font-size: 18px;
           }
 
           .ct7-card-middle span {
-            font-size: 6px;
+            font-size: 12px;
           }
         }
 

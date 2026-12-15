@@ -108,3 +108,64 @@ section { position: relative; }
   }
   html { scroll-behavior: auto; }
 }
+
+/* ===== Typography pass: Orbitron display / Inter body / JetBrains Mono labels ===== */
+:root {
+  --tm-font-display: "Orbitron", "Inter", system-ui, sans-serif;
+  --tm-font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --tm-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+body {
+  font-family: var(--tm-font-body);
+  font-size: 18px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  background:
+    radial-gradient(1100px 520px at 85% -5%, rgba(0, 229, 255, .10), transparent 60%),
+    radial-gradient(900px 500px at -10% 35%, rgba(0, 229, 255, .06), transparent 55%),
+    var(--tm-black);
+}
+p { font-size: 18px; line-height: 1.72; color: rgba(230, 232, 240, .88); }
+li { line-height: 1.65; }
+h1, h2, h3 {
+  font-family: var(--tm-font-display);
+  letter-spacing: .01em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+h2 { font-size: clamp(34px, 5.2vw, 58px); }
+h3 { font-size: clamp(22px, 3vw, 30px); }
+a, button { font-family: var(--tm-font-body); }
+button, [role="button"] { min-height: 48px; font-size: 16px; font-weight: 600; }
+nav a { font-size: 15px; font-weight: 600; letter-spacing: .12em; padding-block: 12px; }
+small { font-size: 13.5px; line-height: 1.55; }
+code, kbd, pre { font-family: var(--tm-font-mono); }
+
+/* Softer brand cards, glows and section rhythm */
+section { scroll-margin-top: 96px; }
+[class*="card"], [class*="panel"] {
+  border-color: rgba(0, 229, 255, .16);
+}
+a[class*="card"], article[class*="card"] {
+  transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+a[class*="card"]:hover, article[class*="card"]:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 229, 255, .45);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, .45), 0 0 0 1px rgba(0, 229, 255, .12), 0 0 32px rgba(0, 229, 255, .10);
+}
+.tm-marquee { padding: 18px 0; }
+.tm-marquee-group { font-size: 15px; letter-spacing: .3em; }
+
+@media (max-width: 640px) {
+  body { font-size: 16.5px; }
+  p { font-size: 17px; line-height: 1.68; }
+  nav a { font-size: 14px; }
+  h2 { font-size: clamp(30px, 9vw, 40px); }
+  .tm-marquee-group { font-size: 13.5px; letter-spacing: .22em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  a[class*="card"], article[class*="card"] { transition: none; }
+  a[class*="card"]:hover, article[class*="card"]:hover { transform: none; }
+}

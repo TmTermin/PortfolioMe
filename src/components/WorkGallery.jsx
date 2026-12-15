@@ -1109,8 +1109,8 @@ export default function WorkGallery() {
         }
 
         .wgx-header-left > span {
-          font-family: monospace;
-          font-size: 11px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 17px;
           color: var(--active-accent);
         }
 
@@ -1122,10 +1122,10 @@ export default function WorkGallery() {
 
         .wgx-header small,
         .wgx-header-right > span {
-          font-family: monospace;
-          font-size: 7px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 13px;
           letter-spacing: .18em;
-          color: rgba(255,255,255,.3);
+          color: rgba(230,232,240,.72);
         }
 
         .wgx-header-right b {
@@ -1133,12 +1133,12 @@ export default function WorkGallery() {
           align-items: center;
           gap: 7px;
 
-          font-family: monospace;
-          font-size: 7px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 13px;
           font-weight: 400;
           letter-spacing: .15em;
 
-          color: rgba(255,255,255,.4);
+          color: rgba(230,232,240,.72);
         }
 
         .wgx-header-right b i {
@@ -1186,8 +1186,8 @@ export default function WorkGallery() {
 
           margin-bottom: 17px;
 
-          font-family: monospace;
-          font-size: 7px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 13px;
           letter-spacing: .2em;
 
           color:
@@ -1211,7 +1211,7 @@ export default function WorkGallery() {
         .wgx-intro h2 em {
           font-style: italic;
           font-weight: 350;
-          color: rgba(255,255,255,.23);
+          color: rgba(230,232,240,.72);
         }
 
         .wgx-intro-copy {
@@ -1221,10 +1221,10 @@ export default function WorkGallery() {
         .wgx-intro-copy p {
           margin: 0;
 
-          font-size: 10px;
+          font-size: 16px;
           line-height: 1.8;
 
-          color: rgba(255,255,255,.4);
+          color: rgba(230,232,240,.72);
         }
 
         .wgx-intro-copy > div {
@@ -1235,11 +1235,11 @@ export default function WorkGallery() {
 
           margin-top: 20px;
 
-          font-family: monospace;
-          font-size: 6px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 12px;
           letter-spacing: .14em;
 
-          color: rgba(255,255,255,.25);
+          color: rgba(230,232,240,.72);
         }
 
         .wgx-intro-copy i {
@@ -1558,8 +1558,8 @@ export default function WorkGallery() {
           justify-content: space-between;
           align-items: center;
 
-          font-family: monospace;
-          font-size: 7px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 13px;
           letter-spacing: .14em;
         }
 
@@ -1600,9 +1600,9 @@ export default function WorkGallery() {
 
           z-index: 150;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .2em;
 
@@ -1654,8 +1654,8 @@ export default function WorkGallery() {
           transform-origin:
             left center;
 
-          font-family: monospace;
-          font-size: 6px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 12px;
           letter-spacing: .18em;
 
           color:
@@ -1811,9 +1811,9 @@ export default function WorkGallery() {
 
           gap: 8px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
           letter-spacing: .17em;
 
           color:
@@ -1879,7 +1879,7 @@ export default function WorkGallery() {
           color:
             var(--card-accent);
 
-          font-size: 18px;
+          font-size: 22px;
 
           transition:
             transform .35s ease,
@@ -1905,7 +1905,7 @@ export default function WorkGallery() {
 
           max-width: 480px;
 
-          font-size: 9px;
+          font-size: 15px;
           line-height: 1.7;
 
           color:
@@ -1939,8 +1939,8 @@ export default function WorkGallery() {
           background:
             rgba(255,255,255,.025);
 
-          font-family: monospace;
-          font-size: 5px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 12.5px;
 
           letter-spacing: .1em;
 
@@ -1972,8 +1972,8 @@ export default function WorkGallery() {
             1px solid
             rgba(255,255,255,.08);
 
-          font-family: monospace;
-          font-size: 5px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 12.5px;
 
           color:
             rgba(255,255,255,.5);
@@ -2022,9 +2022,9 @@ export default function WorkGallery() {
         }
 
         .wgx-footer small {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 5px;
+          font-size: 12.5px;
           letter-spacing: .14em;
 
           color:
@@ -2032,9 +2032,9 @@ export default function WorkGallery() {
         }
 
         .wgx-footer strong {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
           letter-spacing: .1em;
 
           color:
@@ -2065,8 +2065,8 @@ export default function WorkGallery() {
 
           cursor: pointer;
 
-          font-family: monospace;
-          font-size: 6px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 12px;
 
           letter-spacing: .1em;
 
@@ -2095,7 +2095,7 @@ export default function WorkGallery() {
           color:
             var(--card-accent);
 
-          font-size: 13px;
+          font-size: 19px;
         }
 
         /* =====================================================
@@ -2219,9 +2219,9 @@ export default function WorkGallery() {
         }
 
         .wgx-nav span {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 6px;
+          font-size: 12px;
 
           letter-spacing: .16em;
 
@@ -2290,23 +2290,23 @@ export default function WorkGallery() {
 
           gap: 7px;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
           color:
             rgba(255,255,255,.3);
         }
 
         .wgx-counter strong {
-          font-size: 18px;
+          font-size: 22px;
           color: #fff;
         }
 
         .wgx-counter small {
-          font-size: 7px;
+          font-size: 13px;
         }
 
         .wgx-counter span {
-          font-size: 8px;
+          font-size: 14px;
         }
 
         .wgx-dots {
@@ -2373,8 +2373,8 @@ export default function WorkGallery() {
 
           gap: 12px;
 
-          font-family: monospace;
-          font-size: 6px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 12px;
 
           letter-spacing: .14em;
 
@@ -2467,7 +2467,7 @@ export default function WorkGallery() {
         }
 
         .wgx-marquee-group span {
-          font-size: 10px;
+          font-size: 16px;
 
           font-weight: 700;
 
@@ -2478,7 +2478,7 @@ export default function WorkGallery() {
         }
 
         .wgx-marquee-group b {
-          font-size: 8px;
+          font-size: 14px;
 
           color:
             var(--active-accent);
@@ -2581,8 +2581,8 @@ export default function WorkGallery() {
         }
 
         .wgx-browser-body small {
-          font-family: monospace;
-          font-size: 6px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 12px;
 
           letter-spacing: .2em;
 
@@ -2843,9 +2843,9 @@ export default function WorkGallery() {
         }
 
         .wgx-ai-core span {
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 23px;
+          font-size: 27px;
 
           letter-spacing: .08em;
 
@@ -2907,9 +2907,9 @@ export default function WorkGallery() {
         .wgx-ai-number {
           position: absolute;
 
-          font-family: monospace;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-          font-size: 8px;
+          font-size: 14px;
 
           color:
             var(--visual-accent);
@@ -2966,8 +2966,8 @@ export default function WorkGallery() {
 
           border-radius: 50%;
 
-          font-family: monospace;
-          font-size: 7px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 13px;
 
           letter-spacing: .18em;
 
@@ -3003,8 +3003,8 @@ export default function WorkGallery() {
           background:
             rgba(255,255,255,.025);
 
-          font-family: monospace;
-          font-size: 7px;
+          font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+          font-size: 13px;
 
           color:
             var(--visual-accent);
@@ -3216,7 +3216,7 @@ export default function WorkGallery() {
           }
 
           .wgx-description {
-            font-size: 8px;
+            font-size: 14px;
           }
 
           .wgx-footer {

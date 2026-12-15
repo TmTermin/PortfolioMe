@@ -617,7 +617,7 @@ export default function Navbar() {
           color:
             rgba(255,255,255,.25);
 
-          font-size: 12px;
+          font-size: 18px;
         }
 
 
@@ -743,7 +743,7 @@ export default function Navbar() {
           left: 8px;
           top: 6px;
 
-          font-size: 5px;
+          font-size: 12.5px;
 
           color:
             rgba(255,255,255,.2);
@@ -918,7 +918,7 @@ export default function Navbar() {
 
           border-radius: 50%;
 
-          font-size: 12px;
+          font-size: 18px;
 
           font-weight: 400;
 
@@ -1323,7 +1323,7 @@ export default function Navbar() {
 
           border-radius: 50%;
 
-          font-size: 15px;
+          font-size: 20px;
 
           font-weight: 300;
 
@@ -1475,7 +1475,7 @@ export default function Navbar() {
 
           .ac-brand-text {
 
-            font-size: 8px;
+            font-size: 14px;
           }
 
 
@@ -1508,7 +1508,7 @@ export default function Navbar() {
 
           .mobile-menu-bottom {
 
-            font-size: 6px;
+            font-size: 12px;
           }
 
         }

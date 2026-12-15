@@ -1584,8 +1584,7 @@ export default function Services() {
           margin:
             0 0 28px;
 
-          font-size:
-            15px;
+          font-size: 20px;
 
           line-height:
             1.8;
@@ -2431,8 +2430,7 @@ export default function Services() {
           right: 9px;
           bottom: 8px;
 
-          font-size:
-            10px;
+          font-size: 16px;
 
           color:
             rgba(255,255,255,.18);
@@ -2867,8 +2865,7 @@ export default function Services() {
           margin:
             0 0 25px;
 
-          font-size:
-            12px;
+          font-size: 18px;
 
           line-height:
             1.8;
@@ -3027,8 +3024,7 @@ export default function Services() {
 
         .svx-service-feature-bottom
         button b {
-          font-size:
-            15px;
+          font-size: 20px;
 
           font-weight:
             300;
@@ -3144,8 +3140,7 @@ export default function Services() {
           font-style:
             normal;
 
-          font-size:
-            14px;
+          font-size: 19px;
 
           text-align:
             right;
@@ -3624,8 +3619,7 @@ export default function Services() {
           }
 
           .svx-section-id {
-            font-size:
-              7px;
+            font-size: 13px;
 
             gap:
               9px;
@@ -3642,8 +3636,7 @@ export default function Services() {
           }
 
           .svx-intro-copy p {
-            font-size:
-              13px;
+            font-size: 19px;
           }
 
           .svx-language-group {
@@ -3655,8 +3648,7 @@ export default function Services() {
             gap:
               7px;
 
-            font-size:
-              7px;
+            font-size: 13px;
           }
 
           .svx-language-icon {
@@ -3702,8 +3694,7 @@ export default function Services() {
           }
 
           .svx-tool-name {
-            font-size:
-              6px;
+            font-size: 12px;
           }
 
           .svx-service-feature {
@@ -3757,8 +3748,7 @@ export default function Services() {
           }
 
           .svx-footer-system {
-            font-size:
-              6px;
+            font-size: 12px;
           }
 
           .svx-footer-system span:nth-last-child(1) {

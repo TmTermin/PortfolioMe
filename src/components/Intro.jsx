@@ -265,7 +265,7 @@ export default function Intro() {
             Consolas,
             monospace;
 
-          font-size: 9px;
+          font-size: 15px;
           letter-spacing: .22em;
 
           color: var(--intro-muted);
@@ -430,7 +430,7 @@ export default function Intro() {
             Helvetica,
             sans-serif;
 
-          font-size: 25px;
+          font-size: 29px;
           font-weight: 900;
 
           letter-spacing: -.08em;
@@ -617,11 +617,11 @@ export default function Intro() {
             Consolas,
             monospace;
 
-          font-size: 9px;
+          font-size: 15px;
 
           letter-spacing: .4em;
 
-          color: rgba(255,255,255,.28);
+          color: rgba(230,232,240,.72);
 
           opacity: 0;
 
@@ -669,11 +669,11 @@ export default function Intro() {
             ui-monospace,
             monospace;
 
-          font-size: 8px;
+          font-size: 14px;
 
           letter-spacing: .2em;
 
-          color: rgba(255,255,255,.3);
+          color: rgba(230,232,240,.72);
         }
 
         .intro-tt-loading-track {
@@ -1022,7 +1022,7 @@ export default function Intro() {
           }
 
           .intro-tt-corner {
-            font-size: 7px;
+            font-size: 13px;
           }
 
           .intro-tt-corner.top-left {
@@ -1052,7 +1052,7 @@ export default function Intro() {
           }
 
           .intro-tt-mark span {
-            font-size: 20px;
+            font-size: 24px;
           }
 
           .intro-tt-name {
@@ -1062,7 +1062,7 @@ export default function Intro() {
           .intro-tt-welcome {
             margin-top: 25px;
 
-            font-size: 8px;
+            font-size: 14px;
 
             letter-spacing: .25em;
           }
@@ -1073,7 +1073,7 @@ export default function Intro() {
 
           .intro-tt-sub {
             margin-top: 140px;
-            font-size: 7px;
+            font-size: 13px;
             letter-spacing: .28em;
           }
 

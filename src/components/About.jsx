@@ -1619,7 +1619,7 @@ export default function About() {
 
         .about-floating-label span {
 
-          font-size: 7px;
+          font-size: 13px;
 
           color:
             rgba(255,255,255,.22);
@@ -1628,7 +1628,7 @@ export default function About() {
 
         .about-floating-label strong {
 
-          font-size: 8px;
+          font-size: 14px;
 
           font-weight: 400;
 
@@ -2148,8 +2148,7 @@ export default function About() {
 
         .about-cta b {
 
-          font-size:
-            18px;
+          font-size: 22px;
 
           font-weight:
             300;
@@ -2247,8 +2246,7 @@ export default function About() {
 
         .about-marquee-group i {
 
-          font-size:
-            20px;
+          font-size: 24px;
 
           font-style:
             normal;
@@ -2406,8 +2404,7 @@ export default function About() {
 
           .about-header-left {
 
-            font-size:
-              8px;
+            font-size: 14px;
           }
 
 
@@ -2501,8 +2498,7 @@ export default function About() {
 
           .about-description p {
 
-            font-size:
-              13px;
+            font-size: 19px;
 
             line-height:
               1.8;
@@ -2528,8 +2524,7 @@ export default function About() {
 
           .about-tags span {
 
-            font-size:
-              6px;
+            font-size: 12px;
           }
 
 

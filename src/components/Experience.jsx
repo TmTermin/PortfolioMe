@@ -615,8 +615,7 @@ export default function Experience() {
             font-family:
               monospace;
 
-            font-size:
-              10px;
+            font-size: 16px;
 
             letter-spacing:
               .25em;
@@ -641,8 +640,7 @@ export default function Experience() {
             margin-top:
               20px;
 
-            font-size:
-              11px;
+            font-size: 17px;
 
             color:
               rgba(255,255,255,.3);
@@ -1412,8 +1410,7 @@ export default function Experience() {
             "DM Mono",
             monospace;
 
-          font-size:
-            7px;
+          font-size: 13px;
 
           letter-spacing:
             .18em;
@@ -1423,8 +1420,7 @@ export default function Experience() {
         }
 
         .expx-section-label > span {
-          font-size:
-            11px;
+          font-size: 17px;
 
           color:
             rgba(255,255,255,.8);
@@ -1515,8 +1511,7 @@ export default function Experience() {
             "DM Mono",
             monospace;
 
-          font-size:
-            7px;
+          font-size: 13px;
 
           letter-spacing:
             .24em;
@@ -1569,8 +1564,7 @@ export default function Experience() {
           margin:
             0 0 25px;
 
-          font-size:
-            11px;
+          font-size: 17px;
 
           line-height:
             1.8;
@@ -1593,8 +1587,7 @@ export default function Experience() {
             "DM Mono",
             monospace;
 
-          font-size:
-            6px;
+          font-size: 12px;
 
           letter-spacing:
             .17em;
@@ -1774,8 +1767,7 @@ export default function Experience() {
             "DM Mono",
             monospace;
 
-          font-size:
-            6px;
+          font-size: 12px;
 
           letter-spacing:
             .12em;
@@ -1940,8 +1932,7 @@ export default function Experience() {
             "DM Mono",
             monospace;
 
-          font-size:
-            7px;
+          font-size: 13px;
 
           letter-spacing:
             .18em;
@@ -2529,16 +2520,14 @@ export default function Experience() {
         }
 
         .expx-card-index span {
-          font-size:
-            12px;
+          font-size: 18px;
 
           color:
             rgba(255,255,255,.75);
         }
 
         .expx-card-index small {
-          font-size:
-            6px;
+          font-size: 12px;
 
           color:
             rgba(255,255,255,.2);
@@ -2549,8 +2538,7 @@ export default function Experience() {
             "DM Mono",
             monospace;
 
-          font-size:
-            7px;
+          font-size: 13px;
 
           letter-spacing:
             .17em;
@@ -2593,8 +2581,7 @@ export default function Experience() {
             "DM Mono",
             monospace;
 
-          font-size:
-            6px;
+          font-size: 12px;
 
           letter-spacing:
             .18em;
@@ -2695,8 +2682,7 @@ export default function Experience() {
           margin-top:
             12px;
 
-          font-size:
-            12px;
+          font-size: 18px;
 
           font-weight:
             500;
@@ -2714,8 +2700,7 @@ export default function Experience() {
           max-width:
             440px;
 
-          font-size:
-            10px;
+          font-size: 16px;
 
           line-height:
             1.8;
@@ -2767,8 +2752,7 @@ export default function Experience() {
             "DM Mono",
             monospace;
 
-          font-size:
-            6px;
+          font-size: 12px;
 
           letter-spacing:
             .1em;
@@ -2841,8 +2825,7 @@ export default function Experience() {
             "DM Mono",
             monospace;
 
-          font-size:
-            6px;
+          font-size: 12px;
 
           letter-spacing:
             .17em;
@@ -2852,8 +2835,7 @@ export default function Experience() {
         }
 
         .expx-card-bottom b {
-          font-size:
-            16px;
+          font-size: 21px;
 
           font-weight:
             400;
@@ -3104,8 +3086,7 @@ export default function Experience() {
 
         .expx-counter span,
         .expx-counter small {
-          font-size:
-            7px;
+          font-size: 13px;
 
           color:
             rgba(255,255,255,.25);
@@ -3133,8 +3114,7 @@ export default function Experience() {
             "DM Mono",
             monospace;
 
-          font-size:
-            6px;
+          font-size: 12px;
 
           letter-spacing:
             .15em;
@@ -3226,8 +3206,7 @@ export default function Experience() {
           white-space:
             nowrap;
 
-          font-size:
-            9px;
+          font-size: 15px;
 
           font-weight:
             800;
@@ -3240,8 +3219,7 @@ export default function Experience() {
         }
 
         .expx-marquee b {
-          font-size:
-            8px;
+          font-size: 14px;
 
           color:
             #a78bfa;
@@ -3507,8 +3485,7 @@ export default function Experience() {
           }
 
           .expx-description {
-            font-size:
-              9px;
+            font-size: 15px;
           }
 
           .expx-bg-number {
@@ -3563,26 +3540,22 @@ export default function Experience() {
           }
 
           .expx-card-main h3 {
-            font-size:
-              30px;
+            font-size: 34px;
           }
 
           .expx-company {
-            font-size:
-              10px;
+            font-size: 16px;
           }
 
           .expx-description {
-            font-size:
-              8px;
+            font-size: 14px;
 
             line-height:
               1.65;
           }
 
           .expx-tags span {
-            font-size:
-              5px;
+            font-size: 12.5px;
 
             padding:
               6px 7px;

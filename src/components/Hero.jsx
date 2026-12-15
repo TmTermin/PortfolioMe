@@ -989,7 +989,7 @@ alt="TmTermin avatar character"
             "DM Mono",
             monospace;
 
-          font-size: 8px;
+          font-size: 14px;
 
           letter-spacing: .18em;
 
@@ -1176,7 +1176,7 @@ alt="TmTermin avatar character"
             "DM Mono",
             monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .22em;
 
@@ -1570,7 +1570,7 @@ alt="TmTermin avatar character"
             "DM Mono",
             monospace;
 
-          font-size: 9px;
+          font-size: 15px;
 
           letter-spacing: .15em;
 
@@ -1591,7 +1591,7 @@ alt="TmTermin avatar character"
             "DM Mono",
             monospace;
 
-          font-size: 9px;
+          font-size: 15px;
 
           line-height: 1.7;
 
@@ -1634,7 +1634,7 @@ alt="TmTermin avatar character"
             "DM Mono",
             monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           line-height: 1.8;
 
@@ -1835,7 +1835,7 @@ alt="TmTermin avatar character"
         }
 
         .ac2-marquee-group b {
-          font-size: 30px;
+          font-size: 34px;
 
           font-weight: 400;
 
@@ -2084,7 +2084,7 @@ alt="TmTermin avatar character"
             "DM Mono",
             monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .2em;
 
@@ -2199,7 +2199,7 @@ alt="TmTermin avatar character"
         }
 
         .ac2-word-prefix {
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .2em;
 
@@ -2225,7 +2225,7 @@ alt="TmTermin avatar character"
 
           align-items: center;
 
-          font-size: 8px;
+          font-size: 14px;
 
           letter-spacing: .17em;
 
@@ -2276,7 +2276,7 @@ alt="TmTermin avatar character"
             "DM Mono",
             monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .18em;
 
@@ -2349,7 +2349,7 @@ alt="TmTermin avatar character"
             "DM Mono",
             monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .2em;
 
@@ -2474,7 +2474,7 @@ alt="TmTermin avatar character"
         }
 
         .ac2-explore-small {
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .12em;
         }
@@ -2482,7 +2482,7 @@ alt="TmTermin avatar character"
         .ac2-explore strong {
           margin-top: 3px;
 
-          font-size: 10px;
+          font-size: 16px;
 
           letter-spacing: .1em;
         }
@@ -2490,7 +2490,7 @@ alt="TmTermin avatar character"
         .ac2-arrow {
           margin-top: 8px;
 
-          font-size: 20px;
+          font-size: 24px;
 
           transition:
             transform .35s ease;
@@ -2544,7 +2544,7 @@ alt="TmTermin avatar character"
             "DM Mono",
             monospace;
 
-          font-size: 8px;
+          font-size: 14px;
 
           letter-spacing: .18em;
 
@@ -2610,7 +2610,7 @@ alt="TmTermin avatar character"
             "DM Mono",
             monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .18em;
 
@@ -2678,7 +2678,7 @@ alt="TmTermin avatar character"
             "DM Mono",
             monospace;
 
-          font-size: 7px;
+          font-size: 13px;
 
           letter-spacing: .15em;
 
@@ -2794,11 +2794,11 @@ alt="TmTermin avatar character"
           }
 
           .ac2-side-title {
-            font-size: 7px;
+            font-size: 13px;
           }
 
           .ac2-side-meta {
-            font-size: 6px;
+            font-size: 12px;
           }
 
           .ac2-side-line {
@@ -2866,7 +2866,7 @@ alt="TmTermin avatar character"
           }
 
           .ac2-marquee-group b {
-            font-size: 22px;
+            font-size: 26px;
           }
 
           .ac2-center-label {
@@ -2882,15 +2882,15 @@ alt="TmTermin avatar character"
           }
 
           .ac2-explore-small {
-            font-size: 6px;
+            font-size: 12px;
           }
 
           .ac2-explore strong {
-            font-size: 8px;
+            font-size: 14px;
           }
 
           .ac2-arrow {
-            font-size: 16px;
+            font-size: 21px;
 
             margin-top: 5px;
           }
@@ -2905,7 +2905,7 @@ alt="TmTermin avatar character"
 
             gap: 8px;
 
-            font-size: 7px;
+            font-size: 13px;
           }
 
           .ac2-scroll-line {
@@ -2940,7 +2940,7 @@ alt="TmTermin avatar character"
           }
 
           .ac2-topbar {
-            font-size: 6px;
+            font-size: 12px;
           }
 
           .ac2-side {
@@ -2990,7 +2990,7 @@ alt="TmTermin avatar character"
           }
 
           .ac2-word-prefix {
-            font-size: 6px;
+            font-size: 12px;
           }
 
           .ac2-word-window {
@@ -2998,7 +2998,7 @@ alt="TmTermin avatar character"
           }
 
           .ac2-word-window span {
-            font-size: 6px;
+            font-size: 12px;
           }
 
           .ac2-explore {
@@ -3007,23 +3007,23 @@ alt="TmTermin avatar character"
           }
 
           .ac2-explore-small {
-            font-size: 5px;
+            font-size: 12.5px;
           }
 
           .ac2-explore strong {
-            font-size: 7px;
+            font-size: 13px;
           }
 
           .ac2-arrow {
-            font-size: 14px;
+            font-size: 19px;
           }
 
           .ac2-scroll-number {
-            font-size: 7px;
+            font-size: 13px;
           }
 
           .ac2-image-hud {
-            font-size: 6px;
+            font-size: 12px;
           }
 
           .hud-line {
