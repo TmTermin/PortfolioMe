@@ -161,7 +161,7 @@ export default function Footer() {
       <div className="pf-top">
         <div className="pf-brand">
           <div className="pf-brand-box">
-            <img className="tm-logo" src={profile.logo} alt="TmTermin logo" />
+            <img loading="lazy" decoding="async" className="tm-logo" src={profile.logo} alt="TmTermin logo" />
           </div>
 
           <div className="pf-brand-separator" />
@@ -332,7 +332,7 @@ export default function Footer() {
         <div className="pf-signature-ring ring-three" />
 
         <div className="pf-signature-core">
-          <img className="tm-logo tm-logo-signature" src={profile.logo} alt="TmTermin logo" />
+          <img loading="lazy" decoding="async" className="tm-logo tm-logo-signature" src={profile.logo} alt="TmTermin logo" />
         </div>
 
         <div className="pf-signature-cross cross-x" />
