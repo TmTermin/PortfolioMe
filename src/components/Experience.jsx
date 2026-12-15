@@ -741,8 +741,7 @@ export default function Experience() {
           <div>
 
             <span className="expx-eyebrow">
-              WORK / JOURNEY /
-              EXPERIENCE
+              JOURNEY
             </span>
 
             <h2>

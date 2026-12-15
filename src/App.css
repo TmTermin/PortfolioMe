@@ -339,3 +339,104 @@ small, [class*="eyebrow"], [class*="section-label"], [class*="section-id"],
   .pf-title { font-size: clamp(48px, 15vw, 72px) !important; }
   .intro-tt-name { font-size: clamp(36px, 11vw, 56px) !important; }
 }
+
+/* ===== Second verified fix pass (same design; layout only) ===== */
+/* Hero: side copy readable above giant type, labels spaced apart. */
+.ac2-marquee { opacity: .34 !important; }
+.ac2-side {
+  top: 23% !important; z-index: 45 !important;
+  background: rgba(10, 10, 15, .78);
+  border: 1px solid rgba(0, 229, 255, .18);
+  border-radius: 14px; padding: 16px 18px;
+  backdrop-filter: blur(6px);
+}
+.ac2-side-title { color: rgba(230,232,240,.92) !important; animation: none !important; font-size: 14px !important; }
+.ac2-side-meta { color: rgba(0,229,255,.85) !important; font-size: 13px !important; margin-top: 12px !important; }
+.ac2-side-index { color: rgba(230,232,240,.75) !important; }
+.ac2-word-system {
+  top: 15.5% !important; z-index: 46 !important;
+  background: rgba(10,10,15,.8); border: 1px solid rgba(0,229,255,.2);
+  border-radius: 999px; padding: 8px 16px;
+}
+.ac2-word-prefix { color: rgba(230,232,240,.75) !important; font-size: 12.5px !important; }
+.ac2-word-window { width: 230px !important; }
+.ac2-frame-label { color: rgba(230,232,240,.8) !important; font-size: 12.5px !important; z-index: 44; }
+.ac2-center-label { bottom: 8.5% !important; color: rgba(230,232,240,.85) !important; font-size: 12.5px !important;
+  background: rgba(10,10,15,.75); padding: 6px 12px; border-radius: 999px; }
+.ac2-bottom-center { color: rgba(230,232,240,.7) !important; font-size: 12.5px !important; }
+@media (max-width: 1250px) { .ac2-side { display: none !important; } }
+
+/* Tighter section rhythm: no empty black voids. */
+.ac-about, .svx-services, .wgx-section, .expx-section, .ct7-section {
+  padding-top: clamp(56px, 6vw, 80px) !important;
+  padding-bottom: clamp(44px, 5vw, 64px) !important;
+}
+.ct7-container { min-height: 0 !important; gap: clamp(32px, 5vw, 72px) !important; align-items: start !important; }
+.about-layout { gap: clamp(32px, 5vw, 72px) !important; }
+.pf-main { padding: 48px 0 36px !important; }
+.expx-heading { margin-bottom: 28px !important; }
+.expx-progress, .expx-year-nav { display: none !important; }
+.svx-intro, .wgx-intro { margin-block: 20px !important; }
+
+/* Marquee / secondary headlines: words separated. */
+.about-marquee-group, .expx-marquee-track, .ct7-marquee-group,
+.pf-marquee-group, .wgx-marquee-group, .svx-language-item {
+  word-spacing: .35em !important; letter-spacing: .04em !important;
+}
+.about-marquee-group span, .wgx-marquee-group span { margin-inline: .35em; }
+.svx-intro-title { letter-spacing: -.03em !important; word-spacing: .18em; line-height: .92 !important; }
+.svx-intro-second em { letter-spacing: -.02em !important; word-spacing: .18em; color: rgba(230,232,240,.75) !important; }
+.svx-cta-title, .svx-cta h3 { word-spacing: .16em !important; letter-spacing: -.01em !important; }
+.svx-cta-title em, .svx-cta h3 em { margin-left: .18em; }
+
+/* Journey: no duplicate rail labels over card text; cards fill width. */
+.expx-timeline-year { display: none !important; }
+.expx-timeline-item { min-height: 0 !important; margin-bottom: 28px !important; }
+.expx-card { width: min(560px, 92%) !important; min-height: 0 !important; }
+.expx-timeline { max-width: 1100px !important; }
+
+/* Contact cards: label/description/value stacked, never overlapping. */
+.ct7-card-middle { grid-template-columns: 1fr !important; gap: 4px !important; margin-top: 16px !important; }
+.ct7-card-middle small { font-size: 13px !important; color: rgba(230,232,240,.75) !important; }
+.ct7-card-middle strong { font-size: 24px !important; line-height: 1.2; }
+.ct7-card-middle span { overflow-wrap: anywhere; color: rgba(230,232,240,.85) !important; font-size: 15px !important; }
+.ct7-heading h2 { font-size: clamp(48px, 6vw, 92px) !important; }
+.ct7-orbit-area { max-height: 300px !important; margin-bottom: 8px; }
+
+/* Work: side cards inside viewport, controls clear below stage. */
+.wgx-stage { max-width: 1240px !important; margin-bottom: 78px; }
+.wgx-card { width: min(600px, 44vw) !important; }
+.wgx-card-left { transform: translate(calc(-50% - 29vw), -50%) scale(.84) rotateY(8deg) !important; opacity: .58 !important; filter: brightness(.82) saturate(.8) !important; }
+.wgx-card-right { transform: translate(calc(-50% + 29vw), -50%) scale(.84) rotateY(-8deg) !important; opacity: .58 !important; filter: brightness(.82) saturate(.8) !important; }
+.wgx-card-left:hover { transform: translate(calc(-50% - 28.5vw), -50%) scale(.87) rotateY(6deg) !important; opacity: .8 !important; }
+.wgx-card-right:hover { transform: translate(calc(-50% + 28.5vw), -50%) scale(.87) rotateY(-6deg) !important; opacity: .8 !important; }
+.wgx-nav { top: auto !important; bottom: -68px; transform: none !important; }
+.wgx-nav:hover { transform: scale(1.05) !important; }
+.wgx-nav-left { left: calc(50% - 120px) !important; }
+.wgx-nav-right { right: calc(50% - 120px) !important; }
+.wgx-nav span { font-size: 13px !important; color: rgba(230,232,240,.9) !important; }
+@media (max-width: 1250px) {
+  .wgx-card { width: min(560px, 52vw) !important; }
+  .wgx-card-left { transform: translate(calc(-50% - 26vw), -50%) scale(.8) !important; }
+  .wgx-card-right { transform: translate(calc(-50% + 26vw), -50%) scale(.8) !important; }
+}
+
+/* Labels: minimum size + contrast; nav numbers clear of words. */
+.nav-index { position: static !important; opacity: 1 !important; transform: none !important;
+  font-size: 12.5px !important; color: rgba(0,229,255,.85) !important; margin-right: 8px; }
+[class*="eyebrow"], [class*="section-label"], [class*="section-id"],
+.pf-bottom, .pf-info-item small, .svx-footer-system, .ac2-topbar {
+  font-size: max(12.5px, .82rem) !important; color: rgba(230,232,240,.82) !important;
+}
+
+/* About role card: no mid-word break. */
+.about-stat strong { overflow-wrap: normal !important; word-break: normal !important; hyphens: none; }
+.about-stats { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)) !important; }
+
+/* Footer: aligned identity grid, signature in flow, no overlap. */
+.pf-info { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)) !important; }
+.pf-info-item { min-height: 0 !important; }
+.pf-info-item strong { overflow-wrap: anywhere; }
+.pf-signature { position: relative !important; right: auto !important; bottom: auto !important;
+  margin: 28px auto 8px; width: 150px !important; height: 150px !important; transform: none !important; }
+.pf-floating-mark { display: none !important; }
