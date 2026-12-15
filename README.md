@@ -34,6 +34,15 @@ npm run build
 npm run preview
 ```
 
+## Tests
+
+The Password Lab scoring and the Cyber Lab terminal responses are
+covered by unit tests that need no network:
+
+```bash
+npm test
+```
+
 ## Lint
 
 ```bash

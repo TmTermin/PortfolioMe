@@ -1,39 +1,40 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import "./App.css";
+import { scorePassword } from "./lib/password.js";
+import { terminalResponse } from "./lib/terminal.js";
 
 const projects = [
   {
     number: "01",
-    title: "PortfolioMe",
-    type: "PERSONAL SYSTEM",
+    title: "News-Signal-bot",
+    type: "TELEGRAM BOT / AUTOMATION",
     description:
-      "A motion-led portfolio interface built to document my first steps into cybersecurity and frontend engineering.",
-    tags: ["React", "Vite", "UI motion"],
-    link: "https://github.com/TmTermin/PortfolioMe",
+      "Watches the economic calendar, compares each release with the previous reading, sends heuristic XAUUSD and forex signals to Telegram, then checks how the price actually moved.",
+    tags: ["Node.js", "GitHub Actions", "Upstash Redis"],
+    link: "https://github.com/TmTermin/News-Signal-bot",
     accent: "cyan",
-    terminal: ["inspect portfolio-me", "status: online", "stack: react / vite"],
+    terminal: ["inspect news-signal-bot", "schedule: every 10 min", "tests: 12 passing"],
   },
   {
     number: "02",
-    title: "Security Notes",
-    type: "LEARNING LOG",
+    title: "TmTermin_Signal",
+    type: "TELEGRAM MINI APP / API",
     description:
-      "A growing knowledge base for security concepts, threat awareness, and the fundamentals behind safer systems.",
-    tags: ["Cybersecurity", "Research", "Documentation"],
-    link: "https://github.com/TmTermin/security-notes",
+      "The Mini App that displays the bot's signals with live Twelve Data prices. Every token stays server-side behind Vercel serverless functions — nothing secret reaches the browser.",
+    tags: ["JavaScript", "Vercel", "Twelve Data"],
+    link: "https://github.com/TmTermin/TmTermin_Signal",
     accent: "violet",
-    terminal: ["scan security-notes", "topic: threat awareness", "access: public"],
+    terminal: ["open tmtermin-signal", "price feed: live", "tests: 13 passing"],
   },
   {
     number: "03",
-    title: "Linux Notes",
-    type: "LAB JOURNAL",
+    title: "PortfolioMe",
+    type: "PERSONAL SYSTEM",
     description:
-      "Command-line practice and Linux fundamentals — the everyday toolkit for understanding infrastructure.",
-    tags: ["Linux", "CLI", "Systems"],
-    link: "https://github.com/TmTermin/linux-notes",
+      "A motion-led portfolio interface built to document my first steps into cybersecurity and frontend engineering — including the interactive Cyber Lab below.",
+    tags: ["React", "Vite", "UI motion"],
+    link: "https://github.com/TmTermin/PortfolioMe",
     accent: "green",
-    terminal: ["open linux-notes", "mode: command line", "signal: stable"],
+    terminal: ["inspect portfolio-me", "status: online", "stack: react / vite"],
   },
 ];
 
@@ -94,19 +95,20 @@ function speakCyberGreeting() {
   window.speechSynthesis.speak(greeting);
 }
 
+const BOOT_LINES = [
+  "[ OK ] Loading security modules",
+  "[ OK ] Checking network integrity",
+  "[ OK ] Firewall protocol active",
+  "[ OK ] Portfolio system ready",
+];
+
 function BootSequence({ onComplete, onVoice }) {
   const [lineCount, setLineCount] = useState(0);
-  const bootLines = [
-    "[ OK ] Loading security modules",
-    "[ OK ] Checking network integrity",
-    "[ OK ] Firewall protocol active",
-    "[ OK ] Portfolio system ready",
-  ];
 
   useEffect(() => {
     const timer = window.setInterval(() => {
       setLineCount((current) => {
-        if (current >= bootLines.length) {
+        if (current >= BOOT_LINES.length) {
           window.clearInterval(timer);
           window.setTimeout(onComplete, 380);
           return current;
@@ -115,7 +117,7 @@ function BootSequence({ onComplete, onVoice }) {
       });
     }, 330);
     return () => window.clearInterval(timer);
-  }, [bootLines.length, onComplete]);
+  }, [onComplete]);
 
   return (
     <div className="boot-screen" role="status" aria-live="polite">
@@ -123,7 +125,7 @@ function BootSequence({ onComplete, onVoice }) {
         <div className="boot-brand"><span>&lt;/&gt;</span><b>TMTERMIN_OS</b><small>v.01.26</small></div>
         <div className="boot-terminal">
           <p><span className="prompt">$</span> ./initialize-portfolio.sh</p>
-          {bootLines.slice(0, lineCount).map((line) => <p className={line.includes("active") || line.includes("ready") ? "boot-success" : ""} key={line}>{line}</p>)}
+          {BOOT_LINES.slice(0, lineCount).map((line) => <p className={line.includes("active") || line.includes("ready") ? "boot-success" : ""} key={line}>{line}</p>)}
           <span className="boot-cursor" />
         </div>
         <div className="boot-progress"><i style={{ "--boot-progress": `${Math.min(100, lineCount * 25)}%` }} /></div>
@@ -180,21 +182,18 @@ function CyberLab({ sound, onVoice }) {
 
   const executeCommand = (rawCommand) => {
     const command = rawCommand.trim().toLowerCase();
-    const responses = {
-      help: "commands: about · skills · projects · status · scan · voice · lab · clear · contact",
-      about: "TmTermin // cybersecurity student // year 01",
-      skills: "linux 76% · web 82% · security 64% · problem solving 88%",
-      projects: "PortfolioMe · Security Notes · Linux Notes",
-      status: "firewall: active // threat: low // integrity: 98%",
-      scan: "safe educational scan queued // use the SCAN button for visual feedback",
-      lab: "cyber lab: network · shield · scanner · terminal online",
-      contact: "signal open // email channel ready",
-      clear: "",
-    };
-    if (command === "voice" || command === "greet") { onVoice(); setTerminalOutput("voice channel open // greeting transmitted"); setTerminalInput(""); sound("success"); haptic(20); return; }
-    sound(responses[command] ? "click" : "alert");
-    haptic(responses[command] ? 12 : [10, 30, 10]);
-    setTerminalOutput(responses[command] ?? `command not found: ${command || "_"}`);
+    if (command === "voice" || command === "greet") {
+      onVoice();
+      setTerminalOutput("voice channel open // greeting transmitted");
+      setTerminalInput("");
+      sound("success");
+      haptic(20);
+      return;
+    }
+    const response = terminalResponse(command);
+    sound(response !== null ? "click" : "alert");
+    haptic(response !== null ? 12 : [10, 30, 10]);
+    setTerminalOutput(response ?? `command not found: ${command || "_"}`);
     setTerminalInput("");
   };
 
@@ -214,8 +213,7 @@ function CyberLab({ sound, onVoice }) {
     setNetworkRotation({ x: Math.max(-12, Math.min(12, (event.clientY - dragStart.current.y) * -0.12)), y: Math.max(-18, Math.min(18, (event.clientX - dragStart.current.x) * 0.12)) });
   };
 
-  const passwordScore = password.length === 0 ? 0 : Math.min(100, password.length * 7 + (/[A-Z]/.test(password) ? 18 : 0) + (/[^a-zA-Z0-9]/.test(password) ? 20 : 0));
-  const passwordLabel = passwordScore > 78 ? "STRONG" : passwordScore > 46 ? "MEDIUM" : "WEAK";
+  const { score: passwordScore, label: passwordLabel } = scorePassword(password);
 
   return (
     <div className="lab-grid">
@@ -260,7 +258,7 @@ function CyberLab({ sound, onVoice }) {
 
       <div className="lab-panel password-panel">
         <div className="lab-panel-head"><span>07 / PASSWORD LAB</span><b>NO DATA LEAVES YOUR BROWSER</b></div>
-        <label className="password-input"><span>$ test-password</span><input type="password" value={password} onChange={(event) => setPassword(event.target.value)} placeholder="enter a demo password" /></label><div className="password-meter"><i style={{ "--password-score": `${passwordScore}%` }} /></div><div className="password-meta"><span>ENTROPY / {password.length ? `${passwordScore}%` : "—"}</span><strong className={passwordScore > 78 ? "success-text" : passwordScore > 46 ? "warning-text" : "danger-text"}>{password.length ? passwordLabel : "WAITING"}</strong></div>
+        <label className="password-input"><span>$ test-password</span><input type="password" value={password} onChange={(event) => setPassword(event.target.value)} placeholder="enter a demo password" /></label><div className="password-meter"><i style={{ "--password-score": `${passwordScore}%` }} /></div><div className="password-meta"><span>ENTROPY / {password.length ? `${passwordScore}%` : "—"}</span><strong className={passwordScore > 78 ? "success-text" : passwordScore > 46 ? "warning-text" : "danger-text"}>{passwordLabel}</strong></div>
       </div>
 
       <div className="lab-panel timeline-panel">
@@ -273,9 +271,10 @@ function CyberLab({ sound, onVoice }) {
 
 function Reveal({ children, className = "", delay = 0 }) {
   const [visible, setVisible] = useState(false);
+  const nodeRef = useRef(null);
 
   useEffect(() => {
-    const node = document.querySelector(`[data-reveal-id="${delay}-${className}"]`);
+    const node = nodeRef.current;
     if (!node) return undefined;
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -288,11 +287,11 @@ function Reveal({ children, className = "", delay = 0 }) {
     );
     observer.observe(node);
     return () => observer.disconnect();
-  }, [className, delay]);
+  }, []);
 
   return (
     <div
-      data-reveal-id={`${delay}-${className}`}
+      ref={nodeRef}
       className={`reveal ${visible ? "is-visible" : ""} ${className}`}
       style={{ "--reveal-delay": `${delay}ms` }}
     >
@@ -423,7 +422,7 @@ function App() {
                 <p>My journey started with a simple question: what happens behind the screen? Now I&apos;m studying cybersecurity, practicing Linux, and building interfaces that make technical ideas feel clear.</p>
                 <p>I&apos;m early in the journey — and that&apos;s the advantage. Every command is a lesson, every project is a lab, and every bug is an invitation to look closer.</p>
               </div>
-              <div className="fact-row"><div><b>01</b><span>YEAR OF STUDY</span></div><div><b>06</b><span>PUBLIC REPOS</span></div><div><b>∞</b><span>QUESTIONS ASKED</span></div></div>
+              <div className="fact-row"><div><b>01</b><span>YEAR OF STUDY</span></div><div><b>04</b><span>PUBLIC REPOS</span></div><div><b>25</b><span>UNIT TESTS PASSING</span></div></div>
             </div>
           </section>
         </Reveal>
@@ -454,7 +453,7 @@ function App() {
         </Reveal>
 
         <Reveal className="section contact-section" delay={200}>
-          <section id="contact" className="section-inner contact-inner"><div className="contact-signal"><span>05</span><i /><small>CONTACT / SIGNAL</small></div><div><p className="eyebrow">OPEN CHANNEL</p><h2>Let&apos;s make the<br /><span>web safer.</span></h2><p className="section-intro">Always open to learning from people who care about technology, security, and thoughtful digital work.</p><a className="button button-primary" href="mailto:contact@example.com">Start a conversation <span>↗</span></a></div><div className="contact-orbit"><div className="orbit orbit-one" /><div className="orbit orbit-two" /><span>AJ</span></div></section>
+          <section id="contact" className="section-inner contact-inner"><div className="contact-signal"><span>05</span><i /><small>CONTACT / SIGNAL</small></div><div><p className="eyebrow">OPEN CHANNEL</p><h2>Let&apos;s make the<br /><span>web safer.</span></h2><p className="section-intro">Always open to learning from people who care about technology, security, and thoughtful digital work.</p><a className="button button-primary" href="mailto:tmvector.sec@protonmail.com">Start a conversation <span>↗</span></a></div><div className="contact-orbit"><div className="orbit orbit-one" /><div className="orbit orbit-two" /><span>AJ</span></div></section>
         </Reveal>
       </main>
 
