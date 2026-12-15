@@ -1,17 +1,21 @@
 # PortfolioMe
 
-An animated cybersecurity-themed portfolio site built with React and Vite.
-It presents my journey as a beginner in cybersecurity and backend
-development through an interactive, terminal-inspired interface.
+My portfolio site, built with React and Vite. A motion-led,
+section-based design (intro, hero, about, services, work, journey,
+contact) presenting my path as a first-year cybersecurity student who
+builds Telegram bots, Mini Apps and websites.
+
+**BEYOND CODE. BEYOND LIMITS.**
 
 ## Features
 
-- Animated cyber-lab atmosphere with HUD-style interface elements
-- Interactive sections for my background, skills and projects
-- Voice greeting and command-console interactions
-- Mobile touch interactions
-- **Password Lab** — a password-strength checker that runs entirely in
-  the browser. No password data leaves the visitor's device.
+- Animated intro and hero with a TT monogram visual (inline SVG,
+  no binary assets and no hotlinked images)
+- Services aligned with what I offer: Telegram order bots for cafes
+  and small businesses, Mini Apps, portfolio/landing sites
+- Real projects: News-Signal-bot, TmTermin_Signal and this site
+- Honest journey section — learning cybersecurity in public
+- Unit tests, lint and build checked by CI on every push
 
 ## Tech stack
 
@@ -36,8 +40,8 @@ npm run preview
 
 ## Tests
 
-The Password Lab scoring and the Cyber Lab terminal responses are
-covered by unit tests that need no network:
+Password-scoring and terminal-response logic in `src/lib` is covered
+by unit tests that need no network:
 
 ```bash
 npm test
