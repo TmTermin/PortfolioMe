@@ -782,6 +782,9 @@ export default function WorkGallery() {
           onClick={next}
         />
 
+      </div>
+
+      <div className="wgx-controls">
         {/* =================================================
             PREVIOUS BUTTON
         ================================================= */}

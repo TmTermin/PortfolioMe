@@ -440,3 +440,122 @@ small, [class*="eyebrow"], [class*="section-label"], [class*="section-id"],
 .pf-signature { position: relative !important; right: auto !important; bottom: auto !important;
   margin: 28px auto 8px; width: 150px !important; height: 150px !important; transform: none !important; }
 .pf-floating-mark { display: none !important; }
+
+/* ===== Third fix pass (same design; conservative layout fixes only) ===== */
+/* Work: controls in normal flow below stage — always visible, never covered. */
+.wgx-stage { height: 600px !important; margin-bottom: 0 !important; }
+.wgx-controls {
+  position: relative; z-index: 400;
+  display: flex; justify-content: center; gap: 16px;
+  margin-top: 20px;
+  opacity: 0; transform: translateY(20px);
+}
+.wgx-visible .wgx-controls {
+  opacity: 1; transform: translateY(0);
+  transition: opacity .8s .2s ease, transform .9s .2s cubic-bezier(.16,1,.3,1);
+}
+.wgx-controls .wgx-nav {
+  position: static !important; transform: none !important;
+  width: 132px !important; height: 52px !important; min-height: 52px;
+  background: rgba(13,17,23,.95) !important;
+  border: 1px solid rgba(0,229,255,.45) !important;
+  color: var(--tm-ice) !important;
+}
+.wgx-controls .wgx-nav:hover { transform: scale(1.04) !important; }
+.wgx-controls .wgx-nav span { display: inline !important; font-size: 13px !important; color: rgba(230,232,240,.95) !important; }
+/* Work cards: center narrower, side cards clear of it and readable. */
+.wgx-card { width: min(580px, 42vw) !important; height: 545px !important; }
+.wgx-card-left { transform: translate(calc(-50% - 580px), -50%) scale(.86) rotateY(8deg) !important; opacity: .75 !important; filter: brightness(.92) saturate(.9) !important; }
+.wgx-card-right { transform: translate(calc(-50% + 580px), -50%) scale(.86) rotateY(-8deg) !important; opacity: .75 !important; filter: brightness(.92) saturate(.9) !important; }
+.wgx-card-left:hover { transform: translate(calc(-50% - 572px), -50%) scale(.89) rotateY(6deg) !important; opacity: .92 !important; }
+.wgx-card-right:hover { transform: translate(calc(-50% + 572px), -50%) scale(.89) rotateY(-6deg) !important; opacity: .92 !important; }
+.wgx-card-left .wgx-title-row h3, .wgx-card-right .wgx-title-row h3 {
+  font-size: clamp(20px, 2vw, 30px) !important;
+  overflow-wrap: normal !important; word-break: normal !important; hyphens: none;
+}
+.wgx-card-left .wgx-side-status, .wgx-card-right .wgx-side-status { display: none !important; }
+.wgx-card-center .wgx-side-status { font-size: 12.5px !important; color: rgba(230,232,240,.85) !important; }
+@media (max-width: 1400px) {
+  .wgx-card-left { transform: translate(calc(-50% - 520px), -50%) scale(.84) rotateY(8deg) !important; }
+  .wgx-card-right { transform: translate(calc(-50% + 520px), -50%) scale(.84) rotateY(-8deg) !important; }
+}
+@media (max-width: 1250px) {
+  /* Side cards cannot fit without clipping/overlap at this width. */
+  .wgx-card-left, .wgx-card-right { display: none !important; }
+  .wgx-card { width: min(580px, 88vw) !important; }
+}
+/* Work meta: counter / dots / MANUAL grouped, readable. */
+.wgx-meta { max-width: 760px; margin: 18px auto 0 !important; grid-template-columns: auto 1fr auto !important; gap: 28px; }
+.wgx-counter { color: rgba(230,232,240,.85) !important; font-size: 14px !important; }
+.wgx-auto { font-size: 12.5px !important; color: rgba(230,232,240,.88) !important; }
+
+/* Tighter rhythm: no near-empty dark screens between sections. */
+.ac-about, .svx-services, .wgx-section, .expx-section, .ct7-section {
+  padding-top: clamp(40px, 4.5vw, 56px) !important;
+  padding-bottom: clamp(36px, 4vw, 48px) !important;
+}
+.svx-cta { margin-top: 36px !important; }
+.expx-timeline-item { margin-bottom: 20px !important; }
+.expx-card { width: min(640px, 94%) !important; }
+.ct7-orbit-area { max-height: 240px !important; }
+.pf-main { padding: 36px 0 28px !important; }
+.pf-title { font-size: clamp(54px, 7.5vw, 120px) !important; margin-top: 12px !important; }
+.pf-info { margin-top: 32px !important; }
+.pf-signature { width: 120px !important; height: 120px !important; margin-top: 20px; }
+/* Tools: 12 cards in balanced rows, no empty right half. */
+.svx-tools-grid { grid-template-columns: repeat(6, 1fr) !important; }
+@media (max-width: 1100px) { .svx-tools-grid { grid-template-columns: repeat(4, 1fr) !important; } }
+@media (max-width: 760px) { .svx-tools-grid { grid-template-columns: repeat(3, 1fr) !important; } }
+@media (max-width: 480px) { .svx-tools-grid { grid-template-columns: repeat(2, 1fr) !important; } }
+
+/* About CTA: solid background, marquee cannot show through; readable size. */
+.about-cta {
+  background: #0d1117 !important;
+  border: 1px solid rgba(0,229,255,.5) !important;
+  font-size: 13px !important; letter-spacing: .14em;
+  position: relative; z-index: 5;
+}
+.about-cta:hover { background: var(--tm-cyan) !important; color: #03141a !important; }
+/* Language/tool pills: brighter, fades do not eat the edges. */
+.svx-language-item {
+  background: rgba(26,31,43,.92) !important;
+  border: 1px solid rgba(0,229,255,.28) !important;
+  color: rgba(230,232,240,.96) !important;
+}
+.svx-language-fade { opacity: .35 !important; width: 40px !important; }
+
+/* Hero: word pill swaps cleanly (no ghost overlap), labels bright. */
+.ac2-word-window { overflow: hidden !important; height: 22px !important; }
+.ac2-word-window span { visibility: hidden; opacity: 0 !important; transition: opacity .2s ease, transform .35s ease, visibility 0s .2s !important; }
+.ac2-word-window span.active { visibility: visible; opacity: 1 !important; transition: opacity .25s ease .12s, transform .35s ease .12s, visibility 0s !important; }
+.ac2-scroll {
+  color: rgba(230,232,240,.92) !important; font-size: 13px !important;
+  background: rgba(10,10,15,.72); padding: 10px 14px !important; border-radius: 999px;
+}
+.ac2-scroll-number { font-size: 13px !important; color: var(--tm-cyan) !important; }
+.ac2-progress { font-size: 13px !important; color: rgba(230,232,240,.88) !important; }
+.ac2-explore-small { font-size: 12.5px !important; color: rgba(230,232,240,.9) !important; }
+.ac2-explore strong { color: var(--tm-ice) !important; }
+/* Hero avatar: full character visible, feet not cut. */
+.ac2-character { bottom: 0 !important; height: 79vh !important; }
+.ac2-character img:not(.tm-hero-logo) {
+  object-fit: contain !important;
+  object-position: center bottom !important;
+  -webkit-mask-image: linear-gradient(to bottom, #000 97%, transparent 100%) !important;
+  mask-image: linear-gradient(to bottom, #000 97%, transparent 100%) !important;
+}
+
+/* Labels everywhere: minimum size and contrast. */
+nav a { color: rgba(230,232,240,.94) !important; }
+[class*="label"], [class*="meta"], [class*="pill"], [class*="chip"],
+.svx-tool-number, .pf-bottom, .pf-info-item small {
+  font-size: max(12.5px, .82rem) !important;
+  color: rgba(230,232,240,.86) !important;
+}
+.svx-tool-name { color: rgba(230,232,240,.95) !important; }
+
+/* Footer: equal columns, SOON as bright as SEE YOU. */
+.pf-info { grid-template-columns: repeat(4, 1fr) !important; }
+@media (max-width: 900px) { .pf-info { grid-template-columns: repeat(2, 1fr) !important; } }
+.pf-italic span { color: rgba(230,232,240,.92) !important; }
+.pf-outline span { -webkit-text-stroke: 1.5px rgba(230,232,240,.6) !important; }
