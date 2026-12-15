@@ -1,12 +1,16 @@
+import { lazy, Suspense } from "react";
 import Intro from "./components/Intro.jsx";
 import Navbar from "./components/Navbar.jsx";
 import Hero from "./components/Hero.jsx";
-import About from "./components/About.jsx";
-import Services from "./components/Services.jsx";
-import WorkGallery from "./components/WorkGallery.jsx";
-import Experience from "./components/Experience.jsx";
-import Contact from "./components/Contact.jsx";
-import Footer from "./components/Footer.jsx";
+
+// Below-the-fold sections are code-split so the first paint only
+// downloads the intro, navigation and hero.
+const About = lazy(() => import("./components/About.jsx"));
+const Services = lazy(() => import("./components/Services.jsx"));
+const WorkGallery = lazy(() => import("./components/WorkGallery.jsx"));
+const Experience = lazy(() => import("./components/Experience.jsx"));
+const Contact = lazy(() => import("./components/Contact.jsx"));
+const Footer = lazy(() => import("./components/Footer.jsx"));
 
 // TmTermin portfolio — prt template design, personalized.
 // BEYOND CODE. BEYOND LIMITS.
@@ -26,6 +30,10 @@ function BrandMarquee() {
   );
 }
 
+function SectionFallback() {
+  return <div className="tm-section-fallback" aria-hidden="true">TMTERMIN</div>;
+}
+
 export default function App() {
   return (
     <>
@@ -34,14 +42,14 @@ export default function App() {
       <main>
         <Hero />
         <BrandMarquee />
-        <About />
-        <Services />
-        <WorkGallery />
+        <Suspense fallback={<SectionFallback />}><About /></Suspense>
+        <Suspense fallback={<SectionFallback />}><Services /></Suspense>
+        <Suspense fallback={<SectionFallback />}><WorkGallery /></Suspense>
         <BrandMarquee />
-        <Experience />
-        <Contact />
+        <Suspense fallback={<SectionFallback />}><Experience /></Suspense>
+        <Suspense fallback={<SectionFallback />}><Contact /></Suspense>
       </main>
-      <Footer />
+      <Suspense fallback={<SectionFallback />}><Footer /></Suspense>
     </>
   );
 }

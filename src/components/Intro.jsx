@@ -7,7 +7,7 @@ export default function Intro() {
 
   const particles = useMemo(
     () =>
-      Array.from({ length: 34 }, (_, i) => ({
+      Array.from({ length: 12 }, (_, i) => ({
         id: i,
         left: `${(i * 37.7) % 100}%`,
         top: `${(i * 61.3) % 100}%`,
@@ -23,16 +23,16 @@ export default function Intro() {
 
     const nameTimer = setTimeout(() => {
       setPhase("welcome");
-    }, 1500);
+    }, 450);
 
     const exitTimer = setTimeout(() => {
       setPhase("exit");
-    }, 3300);
+    }, 950);
 
     const hideTimer = setTimeout(() => {
       setVisible(false);
       document.body.classList.remove("intro-lock");
-    }, 4000);
+    }, 1300);
 
     return () => {
       clearTimeout(nameTimer);
@@ -1131,7 +1131,7 @@ export default function Intro() {
 
         {/* Corners */}
         <div className="intro-tt-corner top-left">
-          AM / 001
+          TM / 001
         </div>
 
         <div className="intro-tt-corner top-right">
@@ -1143,7 +1143,7 @@ export default function Intro() {
         </div>
 
         <div className="intro-tt-corner bottom-right">
-          INITIALIZING...
+          READY
         </div>
 
         {/* Giant background number */}
@@ -1192,7 +1192,7 @@ export default function Intro() {
         <div className="intro-tt-loading">
           <div className="intro-tt-loading-top">
             <span>ENTERING EXPERIENCE</span>
-            <span>100%</span>
+            <span>TM / 01</span>
           </div>
 
           <div className="intro-tt-loading-track">

@@ -385,24 +385,7 @@ export default function Services() {
     };
   }, []);
 
-  /* =======================================================
-     SERVICE ROTATION
-  ======================================================= */
-
-  useEffect(() => {
-    if (!capabilities.length) return;
-
-    const interval = setInterval(() => {
-      setActiveService(
-        (prev) =>
-          (prev + 1) %
-          capabilities.length
-      );
-    }, 3500);
-
-    return () =>
-      clearInterval(interval);
-  }, []);
+  // Featured service changes only when the visitor chooses it.
 
   /* =======================================================
      CONTACT

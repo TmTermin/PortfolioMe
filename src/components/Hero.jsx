@@ -31,7 +31,7 @@ export default function Hero() {
 
   const particles = useMemo(
     () =>
-      Array.from({ length: 34 }, (_, i) => ({
+      Array.from({ length: 14 }, (_, i) => ({
         id: i,
         left: `${(i * 37.7) % 100}%`,
         top: `${(i * 61.3) % 100}%`,
@@ -136,7 +136,7 @@ export default function Hero() {
   useEffect(() => {
     const interval = setInterval(() => {
       setActiveWord((prev) => (prev + 1) % words.length);
-    }, 2400);
+    }, 3600);
 
     return () => clearInterval(interval);
   }, [words.length]);

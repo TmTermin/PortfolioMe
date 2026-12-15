@@ -28,16 +28,14 @@ export default function Navbar() {
   ===================================================== */
 
   useEffect(() => {
-    const sections = [
+    const sectionIds = [
       "home",
-      "work",
-      "services",
       "about",
+      "services",
+      "work",
       "experience",
       "contact",
-    ]
-      .map((id) => document.getElementById(id))
-      .filter(Boolean);
+    ];
     let raf = 0;
 
     const handleScroll = () => {
@@ -48,7 +46,10 @@ export default function Navbar() {
 
         let current = "home";
 
-        sections.forEach((section) => {
+        sectionIds
+          .map((id) => document.getElementById(id))
+          .filter(Boolean)
+          .forEach((section) => {
           const rect = section.getBoundingClientRect();
 
           if (rect.top <= 180) {

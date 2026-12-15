@@ -391,7 +391,7 @@ export default function WorkGallery() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [visible, setVisible] = useState(false);
   const [inViewport, setInViewport] = useState(false);
-  const [paused, setPaused] = useState(false);
+  const [paused, setPaused] = useState(true);
 
   const [dragging, setDragging] = useState(false);
   const [dragStart, setDragStart] = useState(0);
@@ -879,7 +879,7 @@ export default function WorkGallery() {
 
         <div className="wgx-auto">
           <span>
-            {paused ? "PAUSED" : "AUTO PLAY"}
+            {paused ? "MANUAL" : "AUTO PLAY"}
           </span>
 
           <div>

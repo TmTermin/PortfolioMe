@@ -197,3 +197,145 @@ h1, h2, h3 { overflow-wrap: break-word; max-width: 100%; }
 /* Cheaper animations: transform/opacity only hints */
 .tm-marquee-track { will-change: transform; }
 img { max-width: 100%; }
+
+/* ===== Verified bug-fix layer (same design, layout/performance only) ===== */
+.tm-section-fallback {
+  min-height: 240px;
+  display: grid;
+  place-items: center;
+  font-family: var(--tm-font-mono);
+  font-size: 13px;
+  letter-spacing: .45em;
+  color: rgba(230, 232, 240, .55);
+  background: var(--tm-black);
+}
+/* Sections size to content: no huge empty black gaps. */
+.ac-about, .svx-services, .wgx-section, .expx-section, .ct7-section, .pf-footer {
+  min-height: 0 !important;
+}
+.ac-about, .svx-services, .expx-section {
+  padding-top: clamp(88px, 10vw, 118px) !important;
+  padding-bottom: clamp(64px, 8vw, 92px) !important;
+}
+.wgx-section, .ct7-section {
+  padding-top: clamp(72px, 8vw, 96px) !important;
+  padding-bottom: clamp(56px, 7vw, 80px) !important;
+}
+.pf-footer { padding-bottom: 44px !important; }
+main > section, .pf-footer { scroll-margin-top: 84px; overflow-x: clip; }
+/* Decorative layers never cover copy or intercept clicks. */
+[class*="glow"], [class*="aura"], [class*="noise"], [class*="grid"],
+[class*="bg-number"], [class*="big-number"], .intro-tt-number,
+.pf-floating-mark, .ac2-crosshair, .ac2-scan-line {
+  pointer-events: none !important;
+}
+.about-big-number, .expx-bg-number, .wgx-big-number, .intro-tt-number {
+  opacity: .05 !important;
+  max-width: 100%;
+  overflow: hidden;
+}
+[class*="glow"], [class*="aura"] { filter: blur(18px) !important; }
+/* Readable labels: bigger, brighter. */
+small, [class*="eyebrow"], [class*="section-label"], [class*="section-id"],
+[class*="meta"], [class*="counter"], [class*="status"], [class*="coordinate"] {
+  font-size: max(12.5px, .82rem) !important;
+  color: rgba(230, 232, 240, .8) !important;
+}
+/* Split headlines: words must not merge or overlap. */
+.about-title, .svx-intro-title, .ct7-heading h2, .pf-title,
+.expx-title-wrap h2, .wgx-header h2 {
+  letter-spacing: -.01em !important;
+  word-spacing: .14em;
+  line-height: 1.04 !important;
+  overflow: visible !important;
+}
+.about-title > *, .pf-title-line, .ct7-heading h2 > * {
+  display: block;
+  margin-bottom: .06em;
+}
+.svx-intro-title span, .svx-intro-title em { letter-spacing: -.01em !important; }
+/* Intro: no overlapping letters, subtitle visible. */
+.intro-tt-name {
+  font-size: clamp(42px, 9vw, 104px) !important;
+  letter-spacing: .02em !important;
+  line-height: 1.05 !important;
+  position: relative; z-index: 3;
+}
+.intro-tt-welcome, .intro-tt-sub { position: relative; z-index: 3; margin-top: 18px; }
+.intro-tt-content { gap: 10px; }
+/* Hero: side copy above the giant marquee, nothing truncated. */
+.ac2-marquee { z-index: 1 !important; opacity: .5; }
+.ac2-side, .ac2-character, .ac2-word-system, .ac2-center-label,
+.ac2-topbar, .ac2-explore, .ac2-scroll { z-index: 6 !important; }
+.ac2-side { max-width: 250px; }
+.ac2-side-title, .ac2-side-meta { white-space: normal !important; line-height: 1.5; }
+.ac2-center-label {
+  white-space: normal !important;
+  text-align: center;
+  max-width: min(560px, 86vw);
+  margin-inline: auto;
+}
+.ac2-word-window { overflow: visible !important; min-width: 0; }
+.tm-hero-logo { width: min(118px, 20vw); bottom: 15%; }
+/* About stats/cards must not look empty. */
+.about-stat { min-height: 0 !important; }
+.about-stat strong { font-size: 16px !important; line-height: 1.45; overflow-wrap: anywhere; }
+.about-layout { align-items: start !important; }
+/* Services: feature card sized to content, readable list + CTA. */
+.svx-service-feature { min-height: 0 !important; }
+.svx-service-feature-content h3 {
+  font-size: clamp(30px, 4.4vw, 52px) !important;
+  letter-spacing: -.01em !important; word-spacing: .12em;
+}
+.svx-service-list button { font-size: 17px !important; min-height: 64px; }
+.svx-services-index { padding-left: 6px; }
+.svx-service-feature-bottom button {
+  color: var(--tm-ice) !important;
+  border: 1px solid rgba(0, 229, 255, .55) !important;
+  background: rgba(0, 229, 255, .08) !important;
+  padding: 14px 20px !important;
+}
+.svx-tools-grid {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)) !important;
+}
+.svx-tool-name { font-size: 16px !important; }
+.svx-fallback-icon { font-size: 26px !important; letter-spacing: .02em; }
+.svx-language-item { font-size: 15px !important; opacity: .92 !important; }
+/* Work: stage centered, side cards clearly secondary, nav above card. */
+.wgx-stage { max-width: 1180px; margin-inline: auto; }
+.wgx-nav { z-index: 20 !important; }
+.wgx-panel { position: relative; z-index: 5; }
+.wgx-card { max-width: 100%; }
+.wgx-description { font-size: 17.5px !important; line-height: 1.65; }
+.wgx-marquee { margin-top: 28px; }
+/* Journey: timeline contained, labels in flow. */
+.expx-timeline { max-width: 1020px; margin-inline: auto; }
+.expx-timeline-year, .expx-year { position: relative !important; white-space: nowrap; }
+.expx-description { font-size: 17px !important; line-height: 1.65; }
+.expx-heading-copy { max-width: 680px; }
+/* Contact: heading fits, cards above decorative orbit. */
+.ct7-heading h2 { font-size: clamp(50px, 7.2vw, 102px) !important; }
+.ct7-container { align-items: start !important; }
+.ct7-links { position: relative; z-index: 5; }
+.ct7-orbit-area { max-height: 380px; }
+.ct7-card { min-height: 0 !important; }
+/* Footer: SEE YOU SOON lines separated, mark behind button. */
+.pf-title { font-size: clamp(58px, 9vw, 138px) !important; line-height: .98 !important; }
+.pf-title-line { overflow: visible !important; }
+.pf-floating-mark { opacity: .35; z-index: 0 !important; }
+.pf-action-row, .pf-info, .pf-signature { position: relative; z-index: 4; }
+.pf-signature { transform: scale(.85); transform-origin: center; }
+/* Cheaper motion. */
+.tm-marquee-track, .about-marquee-track, .expx-marquee-track,
+.ct7-marquee-track, .pf-marquee-track, .wgx-marquee-track {
+  animation-duration: 42s !important;
+}
+@media (max-width: 760px) {
+  .ac2-side { display: none !important; }
+  .ac-about, .svx-services, .expx-section, .wgx-section, .ct7-section {
+    padding-inline: 20px !important;
+  }
+  .ct7-heading h2 { font-size: clamp(44px, 13vw, 64px) !important; }
+  .pf-title { font-size: clamp(48px, 15vw, 72px) !important; }
+  .intro-tt-name { font-size: clamp(36px, 11vw, 56px) !important; }
+}
