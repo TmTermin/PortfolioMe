@@ -1,19 +1,21 @@
 # PortfolioMe
 
-My portfolio site, built with React and Vite. A motion-led,
-section-based design (intro, hero, about, services, work, journey,
-contact) presenting my path as a first-year cybersecurity student who
-builds Telegram bots, Mini Apps and websites.
+My portfolio site, built with React and Vite. A lean single-page
+design (hero, about, services, work, journey, contact) presenting my
+path as a first-year cybersecurity student who builds Telegram bots,
+Mini Apps and websites. Rebuilt clean and fast after a heavy template
+version proved buggy and slow.
 
 **BEYOND CODE. BEYOND LIMITS.**
 
 ## Features
 
-- Animated intro and hero with my real metallic TT logo and avatar
-  character (optimized WebP, embedded — no hotlinked images),
-  floating/glow motions with reduced-motion support
-- Brand palette: Cyber Cyan #00E5FF on Deep Black #0A0A0F,
-  animated marquee dividers, social-share card at /api/og
+- Hero with my real metallic TT logo and animated avatar character
+  (optimized WebP served from /api/logo and /api/avatar — no hotlinks),
+  float/glow motions with reduced-motion support
+- Brand palette: Cyber Cyan #00E5FF on Deep Black #0A0A0F, Inter +
+  JetBrains Mono typography, one marquee divider, share card at /api/og
+- Lean bundle: ~201 KB JS / ~10 KB CSS, no template components
 - Services aligned with what I offer: Telegram order bots for cafes
   and small businesses, Mini Apps, portfolio/landing sites
 - Real projects: News-Signal-bot, TmTermin_Signal and this site
