@@ -9,8 +9,11 @@ builds Telegram bots, Mini Apps and websites.
 
 ## Features
 
-- Animated intro and hero with a TT monogram visual (inline SVG,
-  no binary assets and no hotlinked images)
+- Animated intro and hero with my real metallic TT logo and avatar
+  character (optimized WebP, embedded — no hotlinked images),
+  floating/glow motions with reduced-motion support
+- Brand palette: Cyber Cyan #00E5FF on Deep Black #0A0A0F,
+  animated marquee dividers, social-share card at /api/og
 - Services aligned with what I offer: Telegram order bots for cafes
   and small businesses, Mini Apps, portfolio/landing sites
 - Real projects: News-Signal-bot, TmTermin_Signal and this site

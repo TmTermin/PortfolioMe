@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { profile, capabilities } from "../data/portfolio";
+import { logoImage } from "../assets/images.js";
 
 const rotatingWords = [
   "SIGNAL BOTS",
@@ -340,7 +341,7 @@ export default function About() {
                 />
               ) : (
                 <div className="about-no-image">
-                  TT
+                  <img className="tm-logo" src={logoImage} alt="TmTermin logo" />
                 </div>
               )}
 

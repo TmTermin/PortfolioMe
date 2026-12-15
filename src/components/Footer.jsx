@@ -13,14 +13,6 @@ export default function Footer() {
   const [hoverTop, setHoverTop] = useState(false);
   const [time, setTime] = useState("");
 
-  const initials = [
-    profile?.name,
-    profile?.surname,
-  ]
-    .filter(Boolean)
-    .map((value) => value[0])
-    .join("")
-    .toUpperCase();
 
   /* =========================================================
      LIVE CLOCK
@@ -169,7 +161,7 @@ export default function Footer() {
       <div className="pf-top">
         <div className="pf-brand">
           <div className="pf-brand-box">
-            {initials || "TT"}
+            <img className="tm-logo" src={profile.logo} alt="TmTermin logo" />
           </div>
 
           <div className="pf-brand-separator" />
@@ -301,7 +293,7 @@ export default function Footer() {
           <small>IDENTITY</small>
 
           <strong>
-            {initials || "TT"} / PORTFOLIO
+            TMTERMIN / PORTFOLIO
           </strong>
         </div>
 
@@ -340,9 +332,7 @@ export default function Footer() {
         <div className="pf-signature-ring ring-three" />
 
         <div className="pf-signature-core">
-          <span>
-            {initials || "TT"}
-          </span>
+          <img className="tm-logo tm-logo-signature" src={profile.logo} alt="TmTermin logo" />
         </div>
 
         <div className="pf-signature-cross cross-x" />
@@ -362,7 +352,7 @@ export default function Footer() {
           <i />
 
           <span>
-            {initials || "TT"} / PORTFOLIO
+            TMTERMIN / PORTFOLIO
           </span>
         </div>
 

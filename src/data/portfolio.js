@@ -1,6 +1,5 @@
 // TmTermin — Atajan Jumayev. Real profile, projects and services.
-// Portrait is an inline SVG TT monogram: no binary assets, no hotlinks.
-const monogram = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 1000'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23050707'/%3E%3Cstop offset='1' stop-color='%230a1620'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='1000' fill='url(%23g)'/%3E%3Cg stroke='%23155e6b' stroke-width='1' opacity='.55'%3E%3Cpath d='M0 0V1000'/%3E%3Cpath d='M80 0V1000'/%3E%3Cpath d='M160 0V1000'/%3E%3Cpath d='M240 0V1000'/%3E%3Cpath d='M320 0V1000'/%3E%3Cpath d='M400 0V1000'/%3E%3Cpath d='M480 0V1000'/%3E%3Cpath d='M560 0V1000'/%3E%3Cpath d='M640 0V1000'/%3E%3Cpath d='M720 0V1000'/%3E%3Cpath d='M800 0V1000'/%3E%3Cpath d='M00H800'/%3E%3Cpath d='M080H800'/%3E%3Cpath d='M0160H800'/%3E%3Cpath d='M0240H800'/%3E%3Cpath d='M0320H800'/%3E%3Cpath d='M0400H800'/%3E%3Cpath d='M0480H800'/%3E%3Cpath d='M0560H800'/%3E%3Cpath d='M0640H800'/%3E%3Cpath d='M0720H800'/%3E%3Cpath d='M0800H800'/%3E%3Cpath d='M0880H800'/%3E%3Cpath d='M0960H800'/%3E%3C/g%3E%3Ccircle cx='400' cy='430' r='215' fill='none' stroke='%2322d3ee' stroke-width='2' opacity='.8'/%3E%3Ccircle cx='400' cy='430' r='255' fill='none' stroke='%2322d3ee' stroke-width='1' opacity='.35'/%3E%3Ctext x='400' y='510' font-family='Arial,Helvetica,sans-serif' font-size='230' font-weight='800' fill='%23e8f6f9' text-anchor='middle' letter-spacing='-12'%3ETT%3C/text%3E%3Ctext x='400' y='760' font-family='Arial,Helvetica,sans-serif' font-size='34' letter-spacing='10' fill='%2322d3ee' text-anchor='middle'%3ETMTERMIN%3C/text%3E%3Ctext x='400' y='812' font-family='Arial,Helvetica,sans-serif' font-size='19' letter-spacing='5' fill='%239fb6bd' text-anchor='middle'%3EBEYOND CODE. BEYOND LIMITS.%3C/text%3E%3C/svg%3E";
+import { logoImage, avatarImage } from "../assets/images.js";
 
 export const profile = {
   name: "Tm",
@@ -10,8 +9,9 @@ export const profile = {
   label: "BEYOND CODE. BEYOND LIMITS.",
   intro:
     "I'm Atajan (TmTermin), a first-year cybersecurity student learning by building real systems: a Telegram signal bot, a Mini App with live prices, and bots and sites for small businesses.",
-  portrait: monogram,
-  portraitAlt: monogram,
+  portrait: avatarImage,
+  logo: logoImage,
+  portraitAlt: avatarImage,
   email: "tmvector.sec@protonmail.com",
   github: "github.com/TmTermin",
   telegram: "t.me/tmvectorsec",

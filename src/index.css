@@ -1,5 +1,5 @@
 * { margin: 0; padding: 0; }
-html { background: #07090c; }
+html { background: #0a0a0f; }
 body { margin: 0; min-width: 320px; }
-::selection { background: #80f5d2; color: #07100e; }
-:focus-visible { outline: 2px solid #80f5d2; outline-offset: 4px; }
+::selection { background: #00e5ff; color: #03141a; }
+:focus-visible { outline: 2px solid #00e5ff; outline-offset: 4px; }

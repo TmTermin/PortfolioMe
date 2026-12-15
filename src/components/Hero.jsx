@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { profile } from "../data/portfolio";
+import { logoImage } from "../assets/images.js";
 
 export default function Hero() {
   const heroRef = useRef(null);
@@ -253,7 +254,7 @@ export default function Hero() {
 
         <div className="ac2-top-right">
           <span>{time}</span>
-          <span>ALG / 01</span>
+          <span>TM / 01</span>
         </div>
       </div>
 
@@ -268,7 +269,7 @@ export default function Hero() {
         <span className="ac2-frame-corner br" />
 
         <span className="ac2-frame-label top">
-          SELECTED WORKS
+          REAL SYSTEMS
         </span>
 
         <span className="ac2-frame-label bottom">
@@ -508,17 +509,14 @@ export default function Hero() {
 
         <img
           src={profile?.portrait}
-          alt={
-            profile?.portraitAlt ||
-            profile?.name ||
-            "Developer"
-          }
+alt="TmTermin avatar character"
           draggable="false"
           fetchPriority="high"
           decoding="async"
           onLoad={() => setLoaded(true)}
         />
 
+        <img className="tm-hero-logo" src={logoImage} alt="" aria-hidden="true" draggable="false" />
         <div className="ac2-image-border" />
       </div>
 

@@ -1457,7 +1457,7 @@ export default function Experience() {
             50%;
 
           background:
-            #d9ff3f;
+            #00e5ff;
 
           box-shadow:
             0 0 12px

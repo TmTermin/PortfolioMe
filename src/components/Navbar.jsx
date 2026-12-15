@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { profile } from "../data/portfolio";
+import { logoImage } from "../assets/images.js";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -21,14 +22,6 @@ export default function Navbar() {
      INITIALS
   ===================================================== */
 
-  const initials = [
-    profile?.name,
-    profile?.surname,
-  ]
-    .filter(Boolean)
-    .map((value) => value[0])
-    .join("")
-    .toUpperCase();
 
   /* =====================================================
      SCROLL DETECTION
@@ -172,7 +165,7 @@ export default function Navbar() {
         >
 
           <span className="ac-brand-box">
-            {initials || "AC"}
+            <img className="tm-logo" src={logoImage} alt="TmTermin logo" />
           </span>
 
           <span className="ac-brand-slash">

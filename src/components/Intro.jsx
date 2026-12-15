@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { logoImage } from "../assets/images.js";
 
 export default function Intro() {
   const [visible, setVisible] = useState(true);
@@ -1153,10 +1154,10 @@ export default function Intro() {
         {/* Main content */}
         <main className="intro-tt-content">
 
-          {/* AM logo */}
+          {/* TmTermin logo */}
           <div className="intro-tt-mark">
             <div className="intro-tt-mark-ring" />
-            <span>TT</span>
+            <img className="tm-logo tm-logo-intro" src={logoImage} alt="TmTermin logo" />
           </div>
 
           {/* NAME */}

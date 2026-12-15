@@ -6,6 +6,7 @@ import {
 } from "react";
 
 import { profile } from "../data/portfolio";
+import { logoImage } from "../assets/images.js";
 
 export default function Contact() {
   /* =========================================================
@@ -382,7 +383,7 @@ export default function Contact() {
             <div className="ct7-orbit orbit-3" />
 
             <div className="ct7-orbit-core">
-              <span>TT</span>
+              <img className="tm-logo tm-logo-orbit" src={logoImage} alt="TmTermin logo" />
             </div>
 
             <div className="ct7-orbit-dot dot-1" />
