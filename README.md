@@ -1,16 +1,56 @@
-# React + Vite
+# PortfolioMe
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An animated cybersecurity-themed portfolio site built with React and Vite.
+It presents my journey as a beginner in cybersecurity and backend
+development through an interactive, terminal-inspired interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Animated cyber-lab atmosphere with HUD-style interface elements
+- Interactive sections for my background, skills and projects
+- Voice greeting and command-console interactions
+- Mobile touch interactions
+- **Password Lab** — a password-strength checker that runs entirely in
+  the browser. No password data leaves the visitor's device.
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- CSS animations and effects
+- Oxlint
 
-## Expanding the Oxlint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Lint
+
+```bash
+npm run lint
+```
+
+## Related projects
+
+- [News-Signal-bot](https://github.com/TmTermin/News-Signal-bot) —
+  Telegram bot that watches the economic calendar and sends heuristic
+  XAUUSD/forex signals, with follow-up price checks.
+- [TmTermin_Signal](https://github.com/TmTermin/TmTermin_Signal) —
+  Telegram Mini App and serverless API that display those signals with
+  live Twelve Data prices.
+
+## Security note
+
+Never commit a real `.env` file or any API key. Environment files are
+listed in `.gitignore`; keep real values in your hosting provider's
+environment-variable settings.
