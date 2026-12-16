@@ -559,3 +559,92 @@ nav a { color: rgba(230,232,240,.94) !important; }
 @media (max-width: 900px) { .pf-info { grid-template-columns: repeat(2, 1fr) !important; } }
 .pf-italic span { color: rgba(230,232,240,.92) !important; }
 .pf-outline span { -webkit-text-stroke: 1.5px rgba(230,232,240,.6) !important; }
+
+/* ===== Final minor fix pass (same design; conservative) ===== */
+/* Work: controls + meta + marquee in normal flow below cards, never overlay. */
+.wgx-section { padding-bottom: 40px !important; }
+.wgx-controls { position: static !important; opacity: 1 !important; transform: none !important; margin-top: 16px; }
+.wgx-meta { position: static !important; opacity: 1 !important; transform: none !important; }
+.wgx-marquee {
+  position: relative !important; left: auto !important; right: auto !important; bottom: auto !important;
+  margin-top: 26px; opacity: 1 !important; transform: none !important;
+}
+.wgx-card-left, .wgx-card-right { opacity: .88 !important; filter: brightness(.97) saturate(.95) !important; }
+.wgx-card-left:hover, .wgx-card-right:hover { opacity: 1 !important; }
+.wgx-card .wgx-side-status { left: 34px !important; font-size: 12.5px !important; color: rgba(230,232,240,.88) !important; }
+.wgx-index, .wgx-type, .wgx-category, .wgx-selected { color: rgba(230,232,240,.88) !important; font-size: 13px !important; }
+.wgx-panel { padding-top: 26px !important; }
+.wgx-tags span, .wgx-tools span { color: rgba(230,232,240,.92) !important; font-size: 13px !important; }
+.wgx-footer small { color: rgba(230,232,240,.85) !important; }
+
+/* Services/Capabilities: readable labels, buttons, inactive rows. */
+.svx-service-feature-top, .svx-feature-kicker,
+.svx-service-feature-bottom span, .svx-header-meta,
+.svx-copy-index, .svx-section-label, .svx-language-status {
+  font-size: 12.5px !important; color: rgba(230,232,240,.88) !important; letter-spacing: .14em !important;
+}
+.svx-service-feature-bottom strong { color: rgba(230,232,240,.95) !important; font-size: 15px !important; }
+.svx-service-feature-bottom button, .svx-service-feature-bottom button span, .svx-service-feature-bottom button b {
+  color: var(--tm-ice) !important; font-size: 14px !important; opacity: 1 !important;
+}
+.svx-service-list button { color: rgba(230,232,240,.9) !important; opacity: 1 !important; }
+.svx-service-list button span { font-size: 13px !important; color: rgba(0,229,255,.9) !important; }
+.svx-service-list button strong { color: rgba(230,232,240,.95) !important; }
+.svx-service-list button i { color: rgba(230,232,240,.9) !important; font-size: 18px !important; }
+.svx-cta-actions button, .svx-cta-secondary, .svx-cta-main {
+  color: var(--tm-ice) !important; font-size: 14px !important; opacity: 1 !important;
+  border: 1px solid rgba(0,229,255,.5) !important; background: rgba(13,17,23,.92) !important;
+}
+.svx-cta-main { background: rgba(0,229,255,.16) !important; }
+.svx-skill-pills span, .svx-feature-tags span {
+  font-size: 13px !important; color: rgba(230,232,240,.94) !important; opacity: 1 !important;
+}
+.svx-tool-number, .svx-tool-arrow { font-size: 14px !important; color: rgba(0,229,255,.92) !important; opacity: 1 !important; }
+.svx-intro { margin-block: 8px 16px !important; }
+.svx-service-feature-content { min-height: 0 !important; align-items: center !important; padding-block: 28px; }
+.svx-service-feature { padding-block: 24px !important; }
+
+/* Journey: inactive cards + headline readable, less empty half. */
+.expx-card { opacity: .88 !important; filter: brightness(.95) saturate(.92) !important; min-height: 0 !important; }
+.expx-card-active { opacity: 1 !important; filter: none !important; }
+.expx-title-wrap h2 em { color: rgba(230,232,240,.78) !important; }
+.expx-heading-copy p, .expx-description { color: rgba(230,232,240,.88) !important; }
+.expx-eyebrow, .expx-scroll-hint, .expx-card-index, .expx-bottom-label {
+  font-size: 12.5px !important; color: rgba(230,232,240,.88) !important;
+}
+.expx-heading { margin-bottom: 16px !important; }
+
+/* Contact: heading contrast, tighter center. */
+.ct7-heading h2 span { -webkit-text-stroke: 1.5px rgba(230,232,240,.75) !important; }
+.ct7-heading h2 em { color: rgba(230,232,240,.85) !important; }
+.ct7-intro { color: rgba(230,232,240,.88) !important; margin: 24px 0 20px !important; }
+.ct7-eyebrow, .ct7-status small { font-size: 12.5px !important; color: rgba(230,232,240,.9) !important; }
+.ct7-container { gap: clamp(24px, 4vw, 56px) !important; }
+
+/* Footer: dim labels bright, less empty band. */
+.pf-bottom, .pf-bottom-left, .pf-bottom-center, .pf-bottom-right,
+.pf-action-info, .pf-action-info span, .pf-info-item small {
+  font-size: 12.5px !important; color: rgba(230,232,240,.88) !important; opacity: 1 !important;
+}
+.pf-main { padding: 28px 0 20px !important; }
+.pf-info { margin-top: 22px !important; }
+.pf-signature { margin-top: 12px !important; }
+.pf-bottom { margin-top: 18px !important; padding-top: 16px !important; }
+
+/* Hero: seam softened, footer line above shoes, pill never empty, 00/01 readable. */
+.ac2-character img:not(.tm-hero-logo) {
+  -webkit-mask-image: linear-gradient(to bottom, #000 94%, transparent 100%),
+    linear-gradient(to right, transparent 0, #000 10%, #000 90%, transparent 100%) !important;
+  -webkit-mask-composite: source-in !important;
+  mask-image: linear-gradient(to bottom, #000 94%, transparent 100%),
+    linear-gradient(to right, transparent 0, #000 10%, #000 90%, transparent 100%) !important;
+  mask-composite: intersect !important;
+}
+.ac2-bottom-center {
+  z-index: 80 !important; bottom: 2.2% !important;
+  color: rgba(230,232,240,.9) !important; font-size: 13px !important;
+  background: rgba(10,10,15,.72); padding: 6px 14px; border-radius: 999px;
+}
+.ac2-word-window span { transition: opacity .18s ease, transform .3s ease, visibility 0s .18s !important; }
+.ac2-word-window span.active { opacity: 1 !important; transition: opacity .18s ease, transform .3s ease, visibility 0s !important; }
+.ac2-progress, .ac2-scroll-number { font-size: 13.5px !important; color: rgba(230,232,240,.92) !important; }
